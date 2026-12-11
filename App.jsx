@@ -1,17 +1,12 @@
-import './style.css'
-import Header from './components/Header'
-import StudentForm from './components/StudentForm'
-import StudentList from './components/StudentList'
+import './style.css';
+import StudentPage from './pages/StudentPage';
 
 function App() {
   return (
     <>
-      <Header />
-      <StudentForm />
-      <StudentList />
-
+      <StudentPage />
     </>
-  )
+  );
 }
 
-export default App
+export default App;

@@ -1,13 +1,12 @@
- const Header = () => {
-    return (
-        <>
- <header>
+const Header = () => {
+  return (
+    <>
+      <header>
         <h1>Student Directory</h1>
-        <p>Student Information.</p>
-    </header>
+        <small>Manages Students Information.</small>
+      </header>
+    </>
+  );
+};
 
-</>
-)
-}
-
-export default Header
+export default Header;
